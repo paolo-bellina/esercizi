@@ -1,20 +1,3 @@
-:root{
-  --bg-color: #fcfcfc;
-  --text-main: #1a1a1a;
-  --text-muted: #666666;
-  --border-color: #e5e5e5;
-  --accent-color: #000000;
-  --font-title: 'Playfair Display', Georgia, 'Times New Roman', serif;
-  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-}
-
-
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
 
 
 body {
@@ -68,7 +51,6 @@ body {
   padding: 0.8rem 2rem;
   border: 1px solid var(--border-color);
   border-radius: 4px;
-  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
 

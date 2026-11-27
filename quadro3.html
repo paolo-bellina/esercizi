@@ -1,7 +1,7 @@
 <html>
 <head>
     <title>3</title>
-    <link rel="stylesheet" href="stile2.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='stile2.css') }}">
 </head>
 <body>
     
@@ -9,7 +9,7 @@
         <h1>3</h1>
         <div>
             <figure>
-                <img src="q3.jpg" alt='quadro'>
+                <img src="{{ url_for('static', filename='q3.jpg') }}">
                 <p class="price-meta"> valutazione: 220$</p>
                 
             </figure>

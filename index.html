@@ -2,7 +2,7 @@
 	<head>
 		<meta charset='utf-8'>
 		<title>index</title>
-		<link rel="stylesheet" href="stile.css">
+		<link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
 	</head>
 	<body>
 		<div class="intestazione">
@@ -11,7 +11,7 @@
 </div>
 
 <div class="menu">
-  <a class="voce" href="progetto.html">Home</a>
+  <a  href="{{ url_for('progetto') }}">Home</a>
 </div>
 
 

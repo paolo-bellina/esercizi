@@ -1,7 +1,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: #0d1117; /* Sfondo scuro profondo stile mostra d'arte notturna */
+    background: #0d1117; 
     margin: 0;
     padding: 0;
     display: flex;
@@ -23,9 +23,7 @@ body {
     border: 2px solid #ffffff;
     border-radius: 4px;
     position: relative;
-    overflow: hidden;
-    transition: all 0.4s ease;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    
 }
 
 

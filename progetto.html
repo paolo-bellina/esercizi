@@ -2,12 +2,12 @@
 	<head>
 		<meta charset='utf-8'>
 		<title>progetto</title>
-		<link rel="stylesheet" href="stile3.css">
+		<link rel="stylesheet" href="{{ url_for('static', filename='stile3.css') }}">
 	</head>
 	<body>
-		<a class="voce" href="quadro1.html">quadro 1</a>
-		<a class="voce" href="quadro2.html">quadro 2</a>
-		<a class="voce" href="quadro3.html">quadro 3</a>
+		<a  href="{{ url_for('q1') }}">quadro 1</a>
+		<a  href="{{ url_for('q2') }}">quadro 2</a>
+		<a  href="{{ url_for('q3') }}">quadro 3</a>
 	
 		
 	</body>
