@@ -5,21 +5,33 @@ app = Flask (__name__)
 def homepage() :
     return render_template('index.html')
 
-@app.route('/')
+@app.route('/progetto')
 def progetto():
     return render_template('progetto.html')
 
-@app.route('/')
+@app.route('/q1')
 def q1():
     return render_template('quadro1.html')
 
-@app.route('/')
+@app.route('/q2')
 def q2():
     return render_template('quadro2.html')
 
-@app.route('/')
+@app.route('/q3')
 def q3():
     return render_template('quadro3.html')
+
+@app.route('/quadri')
+def quadri():
+    quadro=int(input('seleziona il quadro:'))
+    if quadro==1:
+        return render_template('quadro1.html')
+    if quadro==2:
+        return render_template('quadro2.html')
+    if quadro==3:
+        return render_template('quadro3.html')
+    if quadro>3:
+        return print('i quadri sono solo 3')
 
 
 
