@@ -21,7 +21,7 @@ def q2():
 def q3():
     return render_template('quadro3.html')
 
-@app.route('/quadri')
+@app.route('/quadri/<quadro>')
 def quadri():
     quadro=int(input('seleziona il quadro:'))
     if quadro==1:
