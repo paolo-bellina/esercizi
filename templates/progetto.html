@@ -5,7 +5,14 @@
 		<link rel="stylesheet" href="{{ url_for('static', filename='stile3.css') }}">
 	</head>
 	<body>
-		<a  href="{{ url_for('quadri') }}">quadri</a>
+		 <header>
+   		<ul>
+  {% for k in nomi_quadri %}
+<li>		<a href="{{url_for('quadri')}}">{{k}}</a></li>
+ {% endfor %}
+</ul>
+ </header>
+		
 		
 	
 		

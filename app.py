@@ -7,7 +7,8 @@ def homepage() :
 
 @app.route('/progetto')
 def progetto():
-    return render_template('progetto.html')
+    lista=[1,2,3]
+    return render_template('progetto.html', nomi_quadri=lista)
 
 @app.route('/q1')
 def q1():
@@ -21,17 +22,10 @@ def q2():
 def q3():
     return render_template('quadro3.html')
 
-@app.route('/quadri/<quadro>')
+@app.route('/quadri')
 def quadri():
-    quadro=int(input('seleziona il quadro:'))
-    if quadro==1:
-        return render_template('quadro1.html')
-    if quadro==2:
-        return render_template('quadro2.html')
-    if quadro==3:
-        return render_template('quadro3.html')
-    if quadro>3:
-        return print('i quadri sono solo 3')
+   return render_template("quadro1.html")
+
 
 
 
