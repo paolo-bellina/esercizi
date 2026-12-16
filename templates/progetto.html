@@ -7,8 +7,8 @@
 	<body>
 		<header>
 			<ul>
-			{% for k in nomi_quadri %}
-			<li>		<a href="{{url_for('quadri')}}">{{k}}</a></li>
+			{% for q in nomi_quadri %}
+			<li>		<a href="{{url_for('quadri,q=1,q=2,q=3')}}">{{q}}</a></li>
 			{% endfor %}
 			</ul>
 		</header>

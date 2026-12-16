@@ -24,15 +24,15 @@ def q2():
 def q3():
     return render_template('quadro3.html')
 
-@app.route('/quadri')
-def quadri( nomi_quadri=list[1,2,3]):
-    for k in nomi_quadri:
-        if k==1:
-            quadro=render_template("quadro1.html")
-        elif k==2:
-            quadro=render_template("quadro2.html")
-        elif k==3:
-            quadro=render_template("quadro3.html")
+@app.route('/quadri/<q>')
+def quadri(q):
+    if q==1:
+        tit='1'
+        costo='150'
+        img='q1.jpg'
+        descr='.'
+        quadro=render_template("quadro.html",tit=tit,costo=costo,img=img,descr=descr)
+   
     return quadro
 
 
